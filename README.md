@@ -43,7 +43,8 @@ Open your web browser and navigate to:
 
 ---
 
-🛠️ Configuration & Customization
+
+ ##🛠️ Configuration & Customization
 
 You can customize the environment variables directly inside docker-compose.yml:
 
@@ -62,4 +63,4 @@ Any Expert Advisors (.ex5) or Indicators placed into your local ./data/MQL5/ fol
 
 Designed and maintained by Eduardo Alves (@edualves-tech).  
 Engineered for algorithmic traders, quantitative funds, and cloud architects demanding institutional reliability.
-```
+
