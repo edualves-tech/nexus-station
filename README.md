@@ -32,7 +32,7 @@ curl -O https://raw.githubusercontent.com/edualves-tech/nexus-station/main/docke
 
 # 2. Launch the station in background
 docker compose up -d
-
+``` 
 
 Accessing the Workstation
 Open your web browser and navigate to:  
