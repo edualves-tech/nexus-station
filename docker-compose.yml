@@ -1,0 +1,15 @@
+services:
+  nexus-station:
+    image: ghcr.io/edualves-tech/nexus-station:latest
+    container_name: nexus-station
+    restart: unless-stopped
+    shm_size: "2gb"
+    mem_limit: 8g
+    cpus: 3.5
+    ports:
+      - "6901:6901"
+    environment:
+      - VNC_PW=***
+      - SCREEN_RESOLUTION=1920x1080
+    volumes:
+      - ./data/MQL5:/home/ubuntu/.wine/drive_c/Program Files/MetaTrader 5/MQL5
