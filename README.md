@@ -44,7 +44,7 @@ Open your web browser and navigate to:
 ---
 
 
- ##🛠️ Configuration & Customization
+ ## 🛠️ Configuration & Customization
 
 You can customize the environment variables directly inside docker-compose.yml:
 
